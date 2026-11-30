@@ -39,6 +39,8 @@ Entre mis favoritos se encuentran:
 - Neon White
 - ULTRAKILL
 - Anger Foot
+- Counter Strike 2
+- Team Fortress 2
 
 ## Contacto
 
@@ -46,19 +48,19 @@ Puedes encontrarme en las siguientes plataformas:
 
 <div align="center">
 
-<a href="mailto:carlosruben300408@gmail.com">
+<a href="carlosruben300408@gmail.com" style="text-decoration: none;">
   <img src="https://img.shields.io/badge/Correo-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
 </a>
 
-<a href="https://discord.com/users/zok3003">
+<a href="https://discord.com/users/zok3003" style="text-decoration: none;">
   <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white">
 </a>
 
-<a href="https://steamcommunity.com/profiles/76561198971102655/">
+<a href="https://steamcommunity.com/profiles/76561198971102655/" style="text-decoration: none;">
   <img src="https://img.shields.io/badge/Steam-171A21?style=for-the-badge&logo=steam&logoColor=white">
 </a>
 
-<a href="https://instagram.com/Carl Cmtzn">
+<a href="https://instagram.com/Carl Cmtzn" style="text-decoration: none;">
   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
 </a>
 

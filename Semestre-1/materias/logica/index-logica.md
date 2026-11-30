@@ -1,12 +1,13 @@
 ---
 layout: default
-title: Pensamiento de Ingeniería
+title: Lógica Matemática y Matemáticas Discretas
+parent: 1° Semestre
 nav_order: 2
 has_children: true
 has_toc: false
 ---
 
-# Pensamiento de Ingeniería
+# Lógica Matemática y Matemáticas Discretas
 
 Página principal de la materia.
 
