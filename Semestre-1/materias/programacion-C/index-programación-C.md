@@ -13,9 +13,7 @@ Página principal de la materia.
 
 ## Apartados
 
-- [Tareas](tareas/practica1.md)
-- [Tareas](tareas/practica2.md)
-- [Tareas](tareas/proyecto.md)
+- [Tareas](tareas/tareas.md)
 
 ---
 

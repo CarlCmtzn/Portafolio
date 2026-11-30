@@ -1,10 +1,8 @@
 ---
 layout: default
-title: Semestre 1
-parent: 1° Semestre
-nav_order: 2
+title: 1° Semestre
+nav_order: 3
 has_children: true
-has_toc: false
 ---
 
 # 1° Semestre
