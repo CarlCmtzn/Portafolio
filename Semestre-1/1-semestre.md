@@ -13,9 +13,9 @@ Aquí están los enlaces a las materias relacionadas con código o teoría relac
 
 ## Materias
 
-- [Tareas]materias/logica/index-logica.md)
-- [Tareas]materias/pensamiento-ingenieria/index-pensamiento-ingenieria.md)
-- [Tareas]materias/index-programación-C.mx)
+- [Tareas](materias/logica/index-logica.md)
+- [Tareas](materias/pensamiento-ingenieria/index-pensamiento-ingenieria.md)
+- [Tareas](materias/index-programación-C.mx)
 
 ---
 
