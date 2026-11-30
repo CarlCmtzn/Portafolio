@@ -15,6 +15,7 @@ Página principal de la materia.
 - [Tareas](tareas/practica1.md)
 - [Tareas](tareas/practica2.md)
 - [Tareas](tareas/proyecto.md)
+
 ---
 
 [← Regresar al Inicio]({{ '/' | relative_url }})

@@ -6,41 +6,60 @@ nav_order: 1
 
 # ¡Bienvenido!
 
-Este repositorio está dedicado a la documentación visual de los trabajos realizados durante la carrera de Ingeniería en Inteligencia Artificial.
+Este repositorio está dedicado a la documentación y presentación de los trabajos, proyectos y actividades que he desarrollado durante mi formación en la carrera de Ingeniería en Inteligencia Artificial.
 
-## Contenido del Portafolio
+Aquí encontrarás evidencia de aprendizaje, desarrollos académicos, prácticas y proyectos relacionados con distintas áreas de la inteligencia artificial, programación y tecnologías afines.
 
-- 📚 Contenido referente a las materias
-  - Ejercicios y tareas
-  - Proyectos académicos
+## Sobre mí
 
-- 💻 Proyectos personales
-  - Aplicaciones
-  - Algoritmos
-  - Experimentos y pruebas
+Mi nombre es **Carlos Rubén Salinas Cuamatzin**. Soy **Técnico en Informática**, egresado del **Centro de Estudios Científicos y Tecnológicos No. 12 "José María Morelos"**.
 
-## ¿Cómo está organizado?
+Actualmente curso la **Ingeniería en Inteligencia Artificial** en la **Universidad Iberoamericana Ciudad de México**, donde continúo fortaleciendo mis conocimientos en programación, matemáticas, ciencia de datos e inteligencia artificial.
 
-La documentación se encuentra organizada por materias. Dentro de cada materia encontrarás ejercicios, tareas y proyectos desarrollados durante el semestre.
+## Conóceme
 
-### Ejemplo de estructura
+Además del ámbito académico, me gusta compartir un poco de mis intereses personales:
 
-```text
-📚 Materias
-│
-├─ Pensamiento de Ingeniería
-│  └─ Tareas
-│     ├─ Tarea 1
-│     └─ Tarea 2
-│
-├─ Programación
-│  ├─ Ejercicios y Tareas
-│  └─ Proyectos
-│
-└─ Lógica (Python)
-   ├─ Ejercicios y Tareas
-   └─ Proyectos
-```
+- 🎂 Cumplo años el **30 de abril**, sí, ¡justo en el Día del Niño!
+- 🎨 Mis colores favoritos son el **rojo**, **morado** y **negro**.
+- 🎵 Disfruto una gran variedad de géneros musicales, especialmente aquellos relacionados con la música electrónica, el rock y el metal.
 
-Cada apartado tendrá su link a GitHub en el que, si quieres, puedes descargar mis trabajos.
+Algunos de mis artistas y bandas favoritas son:
 
+- Daft Punk
+- Mägo de Oz
+- Powerwolf
+
+Y muchos más.
+
+- 🎮 También soy aficionado a los videojuegos que requieren rapidez, precisión y capacidad de reacción.
+
+Entre mis favoritos se encuentran:
+
+- Neon White
+- ULTRAKILL
+- Anger Foot
+
+## Contacto
+
+Puedes encontrarme en las siguientes plataformas:
+
+<div align="center">
+
+<a href="mailto:carlosruben300408@gmail.com">
+  <img src="https://img.shields.io/badge/Correo-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
+</a>
+
+<a href="https://discord.com/users/zok3003">
+  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white">
+</a>
+
+<a href="https://steamcommunity.com/profiles/76561198971102655/">
+  <img src="https://img.shields.io/badge/Steam-171A21?style=for-the-badge&logo=steam&logoColor=white">
+</a>
+
+<a href="https://instagram.com/Carl Cmtzn">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
+</a>
+
+</div>
