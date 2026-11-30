@@ -4,6 +4,7 @@ title: Tarea 7 - Definición de Problemas
 parent: Tareas de Pensamiento
 grand_parent: Pensamiento de Ingeniería
 nav_order: 7
+has_toc: false
 ---
 
 # Tarea 7: Definición de Problemas 

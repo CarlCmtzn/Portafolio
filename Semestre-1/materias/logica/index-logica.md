@@ -5,6 +5,7 @@ parent: 1° Semestre
 nav_order: 1
 has_children: true
 has_toc: false
+
 ---
 
 # Lógica Matemática y Matemáticas Discretas

@@ -4,6 +4,7 @@ title: Tarea 8 - Simulación de Montecarlo
 parent: Tareas de Pensamiento
 grand_parent: Pensamiento de Ingeniería
 nav_order: 8
+has_toc: false
 ---
 
 # Tarea 8 - Simulación de Montecarlo

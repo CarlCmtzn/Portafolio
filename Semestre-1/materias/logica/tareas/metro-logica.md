@@ -4,6 +4,7 @@ title: Aplicación de Búsqueda de Caminos al Grafo del Metro
 parent: Tareas de Lógica
 grand_parent: Lógica Matemática y Matemáticas Discretas
 nav_order: 8
+has_toc: false
 ---
 
 # Aplicación de Búsqueda de Caminos al Grafo del Metro

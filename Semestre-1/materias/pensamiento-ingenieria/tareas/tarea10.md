@@ -4,6 +4,7 @@ title: Tarea 10 - Mi Primer Proyecto en LaTeX
 parent: Tareas de Pensamiento
 grand_parent: Pensamiento de Ingeniería
 nav_order: 10
+has_toc: false
 ---
 
 # Tarea 10 - Mi Primer Proyecto en LaTeX
