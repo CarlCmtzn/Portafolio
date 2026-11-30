@@ -20,9 +20,9 @@ Actualmente curso la **Ingeniería en Inteligencia Artificial** en la **Universi
 
 Además del ámbito académico, me gusta compartir un poco de mis intereses personales:
 
-- 🎂 Cumplo años el **30 de abril**, sí, ¡justo en el Día del Niño!
-- 🎨 Mis colores favoritos son el **rojo**, **morado** y **negro**.
-- 🎵 Disfruto una gran variedad de géneros musicales, especialmente aquellos relacionados con la música electrónica, el rock y el metal.
+- Cumplo años el **30 de abril**, sí, ¡justo en el Día del Niño!
+- Mis colores favoritos son el **rojo**, **morado** y **negro**.
+- Disfruto una gran variedad de géneros musicales, especialmente aquellos relacionados con la música electrónica, el rock y el metal.
 
 Algunos de mis artistas y bandas favoritas son:
 
@@ -32,7 +32,7 @@ Algunos de mis artistas y bandas favoritas son:
 
 Y muchos más.
 
-- 🎮 También soy aficionado a los videojuegos que requieren rapidez, precisión y capacidad de reacción.
+- También soy aficionado a los videojuegos que requieren rapidez, precisión y capacidad de reacción.
 
 Entre mis favoritos se encuentran:
 
