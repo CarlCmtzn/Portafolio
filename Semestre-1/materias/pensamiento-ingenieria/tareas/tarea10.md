@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Tarea 10 - Mi Primer Proyecto en LaTeX
-parent: Tareas
+parent: Tareas de Pensamiento
 grand_parent: Pensamiento de Ingeniería
 nav_order: 10
 ---

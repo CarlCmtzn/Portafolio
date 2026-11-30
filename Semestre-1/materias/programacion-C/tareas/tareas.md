@@ -1,10 +1,11 @@
 ---
 layout: default
-title: Tareas
+title: Tareas de Programación
 parent: Fundamentos de Programación y Laboratorio
 nav_order: 1
 has_children: true
 ---
+
 # Tareas
 
 Página principal de la materia.

@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Recursion y Combinatoria
-parent: Tareas
+parent: Tareas de Lógica
 grand_parent: Lógica Matemática y Matemáticas Discretas
 nav_order: 8
 ---

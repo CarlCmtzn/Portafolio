@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Tareas
+title: Tareas de Lógica
 parent: Lógica Matemática y Matemáticas Discretas
 nav_order: 1
 has_children: true

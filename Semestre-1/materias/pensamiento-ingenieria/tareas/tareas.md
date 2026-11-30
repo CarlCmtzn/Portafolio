@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Tareas
+title: Tareas de Pensamiento
 parent: Pensamiento de Ingeniería
 nav_order: 1
 has_children: true

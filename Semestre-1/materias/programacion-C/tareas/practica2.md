@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Práctica 2
-parent: Tareas
+parent: Tareas de Programación
 grand_parent: Fundamentos de Programación y Laboratorio
 nav_order: 2
 ---

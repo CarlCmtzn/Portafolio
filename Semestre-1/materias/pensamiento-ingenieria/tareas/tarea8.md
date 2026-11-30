@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Tarea 8 - Simulación de Montecarlo
-parent: Tareas
+parent: Tareas de Pensamiento
 grand_parent: Pensamiento de Ingeniería
 nav_order: 8
 ---

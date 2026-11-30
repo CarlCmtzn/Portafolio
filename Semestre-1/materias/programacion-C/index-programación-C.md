@@ -4,9 +4,10 @@ title: Fundamentos de Programación y Laboratorio
 parent: 1° Semestre
 nav_order: 3
 has_children: true
+has_toc: false
 ---
 
-# Fundamentos de ProgramacióN Y Laboratorio
+# Fundamentos de Programación y Laboratorio
 
 Página principal de la materia.
 
