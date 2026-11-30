@@ -3,7 +3,7 @@ layout: default
 title: Práctica 2
 parent: Tareas
 grand_parent: Fundamentos de Programación Y Laboratorio
-nav_order: 8
+nav_order: 2
 ---
 
 # Cálculo de Promedio, Nota Máxima, Nota Mínima y Histograma

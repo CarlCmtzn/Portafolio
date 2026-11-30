@@ -4,7 +4,6 @@ title: Pensamiento de Ingeniería
 parent: 1° Semestre
 nav_order: 2
 has_children: true
-has_toc: false
 ---
 
 # Pensamiento de Ingeniería

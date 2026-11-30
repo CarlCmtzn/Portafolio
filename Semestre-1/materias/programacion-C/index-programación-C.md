@@ -1,10 +1,9 @@
 ---
 layout: default
-title: Fundamentos de Programación Y Laboratorio
+title: Fundamentos de Programación y Laboratorio
 parent: 1° Semestre
-nav_order: 2
+nav_order: 3
 has_children: true
-has_toc: false
 ---
 
 # Fundamentos de ProgramacióN Y Laboratorio
